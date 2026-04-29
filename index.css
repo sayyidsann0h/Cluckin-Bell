@@ -226,7 +226,7 @@ body {
   color: white;
 }
 
-/* Comments */
+
 .comments-section {
   background: #FEF9E7;
   border-radius: 0 0 10px 10px;
@@ -255,7 +255,7 @@ body {
   border-color: #1F4E79;
 }
 
-/* Create / Edit Form */
+
 .form-page {
   max-width: 600px;
   margin: 2rem auto;
